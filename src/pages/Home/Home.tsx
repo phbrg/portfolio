@@ -1,6 +1,6 @@
 import s from './Home.module.css'
 
-import { FiUser, FiPhoneCall, FiFile, FiBox } from "react-icons/fi";
+import { FiUser, FiPhoneCall, FiBox } from "react-icons/fi";
 
 import { Button } from '../../components/Button/Button'
 
@@ -42,17 +42,6 @@ export const Home = (language: any) => {
             icon={<FiBox />}
             linkIcon='arrow'
             link='projects' 
-            redirect={false} 
-          />
-          <Button 
-            style='small' 
-            title='Blog' 
-            description={
-              lang == 'eng' ? 'Read posts about my career and technology.' : 'Leia posts sobre minha carreira e tecnologia.'
-            }
-            icon={<FiFile />}
-            linkIcon='arrow'
-            link='blog' 
             redirect={false} 
           />
           <Button 
