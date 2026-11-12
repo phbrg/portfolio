@@ -1,196 +1,86 @@
 .Button {
   display: flex;
-  justify-content: space-between;
   flex-direction: column;
-  padding: 2%;
-}
-
-.big {
-  height: 100%;
-  width: 53.5%;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
   background-color: var(--bgComponents);
   border: 2px solid var(--border);
-  border-radius: 16px;
+  border-radius: var(--radius);
 
   & .textsWrapper {
-    & .icon {
-      font-size: 2vw;
-    }
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
 
-    & h3 {
-      font-size: 1.7vw;
-      font-weight: 560;
-    }
+  & .icon {
+    display: flex;
+    margin-bottom: 0.4rem;
+    font-size: clamp(1.4rem, 1.2rem + 0.5vw, 1.75rem);
 
-    & p {
-      font-size: 1vw;
-      font-weight: 400;
-      color: var(--g2);
+    & > * {
+      stroke-width: 2px;
     }
+  }
+
+  & h3 {
+    font-size: var(--fs-lg);
+    font-weight: 560;
+  }
+
+  & p {
+    font-size: var(--fs-sm);
+    font-weight: 400;
+    color: var(--g2);
   }
 
   & .endIcon {
     display: flex;
-    justify-content: end;
-    width: auto;
+    justify-content: flex-end;
 
     & .linkIcon {
-      font-size: 1.4vw;
+      font-size: clamp(1.25rem, 1.1rem + 0.4vw, 1.5rem);
       color: var(--g2);
+      transition: color var(--t);
     }
   }
 
   &:hover {
-    /* transform: scale(1.012); */
-    background-color: rgba(255, 255, 255, 0.03);
+    background-color: var(--bgHover);
 
-    & .endIcon {
-      & .linkIcon {
-        color: var(--text);
-      }
+    & .endIcon .linkIcon {
+      color: var(--text);
     }
   }
 
   &:active {
     transform: scale(0.99);
+  }
+}
+
+.big {
+  min-height: 9rem;
+
+  & h3 {
+    font-size: calc(var(--fs-lg) * 1.2);
   }
 }
 
 .small {
-  height: 31.5%;
-  width: 100%;
-  background-color: var(--bgComponents);
-  border: 2px solid var(--border);
-  border-radius: 16px;
-  padding: 3.5%;
-
-  & .textsWrapper {
-    & .icon {
-      font-size: 1.8vw;
-    }
-
-    & h3 {
-      font-size: 1.5vw;
-      font-weight: 550;
-    }
-
-    & p {
-      font-size: 0.95vw;
-      font-weight: 400;
-      color: var(--g2);
-    }
-  }
-
-  & .endIcon {
-    display: flex;
-    justify-content: end;
-    width: auto;
-
-    & .linkIcon {
-      font-size: 1.4vw;
-      color: var(--g2);
-    }
-  }
-
-  &:hover {
-    /* transform: scale(1.012); */
-    background-color: rgba(255, 255, 255, 0.03);
-
-    & .endIcon {
-      & .linkIcon {
-        color: var(--text);
-      }
-    }
-  }
-
-  &:active {
-    transform: scale(0.99);
-  }
+  min-height: 8rem;
 }
 
+/* mesma altura do portfólio original: 30vh no desktop, 18vh no mobile */
 .link {
-  height: 30vh;
-  width: 49%;
-  background-color: var(--bgComponents);
-  border: 2px solid var(--border);
-  border-radius: 16px;
-  padding: 2%;
-
-  & .textsWrapper {
-    & .icon {
-      font-size: 1.8vw;
-      & > * {
-        stroke-width: 2px;
-      }
-    }
-
-    & h3 {
-      font-size: 1.7vw;
-      font-weight: 550;
-    }
-
-    & p {
-      font-size: 1vw;
-      font-weight: 400;
-      color: var(--g2);
-    }
-  }
-
-  & .endIcon {
-    display: flex;
-    justify-content: end;
-    width: auto;
-
-    & .linkIcon {
-      font-size: 1.6vw;
-      color: var(--g2);
-      stroke-width: 0.1px;
-    }
-  }
-
-  &:hover {
-    /* transform: scale(1.012); */
-    background-color: rgba(255, 255, 255, 0.03);
-
-    & .endIcon {
-      & .linkIcon {
-        color: var(--text);
-      }
-    }
-  }
-
-  &:active {
-    transform: scale(0.99);
-  }
+  min-height: max(10rem, 30vh);
+  flex: 1 1 calc(50% - 0.5rem);
 }
 
 @media screen and (max-width: 768px) {
-  & .big, .small, .link {
-    padding: 3.5%;
-    width: 100%;
-    height: 18vh;
-    border-radius: 10px;
-
-    & .textsWrapper {
-      & .icon {
-        font-size: 2.6vh;
-      }
-
-      & h3 {
-        font-size: 2.2vh;
-        font-weight: 500;
-      }
-
-      & p {
-        font-size: 1.6vh;
-        font-weight: 400;
-      }
-    }
-
-    & .endIcon {
-      & .linkIcon {
-        font-size: 2vh;
-      }
-    }
+  .link {
+    flex-basis: 100%;
+    min-height: max(8rem, 18vh);
   }
 }

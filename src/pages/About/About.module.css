@@ -1,11 +1,3 @@
 .About {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-@media screen and (max-width: 768px) {
-  .About {
-    padding: var(--rpadding);
-  }
+  gap: clamp(1.25rem, 3vw, 1.75rem);
 }

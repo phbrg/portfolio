@@ -1,97 +1,77 @@
 .Intro {
   display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
   flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
   width: 100%;
-  gap: 12px;
-  margin-top: 2vh;
 
   & .link {
-    display: flex;
+    display: inline-flex;
     align-items: center;
+    gap: 0.5rem;
     width: fit-content;
-    gap: 10px;
+    padding: 0.3rem 0.75rem 0.3rem 0.5rem;
+    margin-left: -0.5rem;
+    border-radius: 999px;
 
     & > * {
       color: var(--darkText);
     }
 
     & .ReturnIcon {
-      font-size: 1vw;
-      stroke-width: 2.5px;
+      font-size: 1rem;
+      stroke-width: 2.2px;
+      transition: transform var(--t), color var(--t);
     }
 
     & p {
-      font-size: 1.1vw;
+      font-size: var(--fs-sm);
       font-weight: 450;
     }
 
     &:hover {
       & > * {
-        color: var(--g2);
+        color: var(--text);
+      }
+
+      & .ReturnIcon {
+        transform: translateX(-3px);
       }
     }
 
     &:active {
-      & > * {
-        color: var(--g3);
-      }
+      transform: scale(0.97);
     }
   }
 
-   & .textsWrapper {
+  & .textsWrapper {
     display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
     flex-direction: column;
-    flex-wrap: wrap;
-    gap: 5px;
+    gap: 0.5rem;
+    width: 100%;
 
     & h3 {
-      font-size: 2vw;
-      font-weight: 600;
+      font-size: var(--fs-xl);
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
     }
 
     & p {
-      font-size: 1vw;
+      font-size: var(--fs-md);
       font-weight: 400;
+      line-height: 1.6;
       color: var(--g2);
 
       & a {
-        color: var(--g2);
+        color: var(--text);
         text-decoration: underline;
+        text-decoration-color: var(--g3);
+        text-underline-offset: 3px;
 
         &:hover {
-          color: var(--text);
+          text-decoration-color: var(--text);
         }
-      }
-    }
-  }
-
-}
-
-@media screen and (max-width: 768px) {
-  .Intro {
-    .link {
-      gap: 5px;
-
-      & .ReturnIcon {
-        font-size: 1.8vh;
-      }
-
-      & p {
-        font-size: 2vh;
-      }
-    }
-
-    & .textsWrapper {
-      & h3 {
-        font-size: 3vh;
-      }
-        
-      & p {
-        font-size: 1.8vh;
       }
     }
   }

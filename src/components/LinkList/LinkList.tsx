@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import s from './LinkList.module.css'
+import { FiArrowUpRight } from 'react-icons/fi';import s from './LinkList.module.css'
 
 type Link = {
   id: number;
@@ -21,19 +21,19 @@ export const LinkList = ({ links }: LinkListType) => {
       {
         links.map((link) => {
           const Tag = link.type === 'NavLink' ? NavLink : 'a';
-          const props = link.type === 'NavLink' ? { to: link.link } : { href: link.link, target: '_blank' };
+          const props = link.type === 'NavLink' ? { to: link.link } : { href: link.link, target: '_blank', rel: 'noopener noreferrer' };
 
           return (
             //@ts-ignore
-            <Tag 
-              key={link.id} 
+            <Tag
+              key={link.id}
               className={s.link}
               {...props}
             >
               <div>
                 <div className={s.linkHeader}>
                   <h3>{link.title}</h3>
-                  <p>{link.date}</p>
+                  <p>{link.date}<FiArrowUpRight className={s.arrow} aria-hidden /></p>
                 </div>
                 <p className={s.description}>{link.description}</p>
               </div>

@@ -1,10 +1,11 @@
 .Header {
-  position: absolute;
-  top: 1%;
-  left: 96.7%;
+  position: fixed;
+  top: clamp(0.6rem, 1.5vh, 1rem);
+  right: clamp(0.75rem, 1.5vw, 1.5rem);
+  z-index: 10;
 
   & a {
-    font-size: 0.8vw;
+    font-size: var(--fs-xs);
     font-weight: 550;
     color: var(--g2);
 
@@ -14,21 +15,6 @@
 
     &:active {
       transform: scale(0.95);
-    }
-  }
-
-  & *::selection {
-    background-color: transparent;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .Header {
-    position: absolute;
-    top: 1%;
-    left: 88%;
-    & a {
-      font-size: 1.4vh;
     }
   }
 }
