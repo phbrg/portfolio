@@ -12,8 +12,8 @@ export const Home = (language: any) => {
         <h1>Pedro H. Bergamin</h1>
         <h2>{
           lang == 'eng' ? 
-          <>FullStack Developer, SAP ABAP analyst @Cognizant and Software Engineering Student @FIAP</> :
-          <>Desenvolvedor FullStack, Analista SAP ABAP @Cognizant e Estudante de Engenharia de Software @FIAP</>
+          <>FullStack Developer, SAP ABAP Assistant @Cognizant and Software Engineering Student @FIAP</> :
+          <>Desenvolvedor FullStack, Assistente SAP ABAP @Cognizant e Estudante de Engenharia de Software @FIAP</>
         }</h2>
       </div>
       <div className={s.buttonsWrapper}>
@@ -23,7 +23,7 @@ export const Home = (language: any) => {
             lang == 'eng' ? 'About me'  : 'Sobre mim'
           } 
           description={
-            lang == 'eng' ? 'Find out more about me and my career.'  : 'Descubra mais sobre mim e minha carreira.'
+            lang == 'eng' ? 'Who I am, what I study and where I work.'  : 'Quem sou eu, o que estudo e onde trabalho.'
           }
           icon={<FiUser />}
           linkIcon='arrow'
@@ -37,7 +37,7 @@ export const Home = (language: any) => {
               lang == 'eng' ? 'Projects'  : 'Projetos'
             }  
             description={
-              lang == 'eng' ? 'Explore some of my best projects.'   : 'Explore alguns dos meus melhores projetos.'
+              lang == 'eng' ? "Some of the projects I've built."   : 'Alguns dos projetos que construí.'
             } 
             icon={<FiBox />}
             linkIcon='arrow'
@@ -63,7 +63,7 @@ export const Home = (language: any) => {
               lang == 'eng' ? 'Contact' : 'Contato'
             }
             description={
-              lang == 'eng' ? 'Get in touch with me.' : 'Entre em contato comigo.'
+              lang == 'eng' ? 'Reach out or find me online.' : 'Fale comigo ou me encontre nas redes.'
             }
             icon={<FiPhoneCall />}
             linkIcon='arrow'

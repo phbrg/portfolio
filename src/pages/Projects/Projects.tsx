@@ -10,8 +10,8 @@ export const Projects = (language: any) => {
         title={lang == 'pt' ? 'Projetos' : 'Projects'}
         description={
           lang == 'pt' ?
-            <>Explore alguns dos meus melhores projetos aqui. Você pode encontrar outros projetos em meu <a href="https://github.com/phbrg?tab=repositories" target="_blank">Github</a>.</> :
-            <>Explore some of my best projects here. You can find others projects on my <a href="https://github.com/phbrg?tab=repositories" target="_blank">here</a>.</>
+            <>Alguns dos projetos que construí. O resto está no meu <a href="https://github.com/phbrg?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</> :
+            <>Some of the projects I've built. The rest are on my <a href="https://github.com/phbrg?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</>
         }
         language={lang}
       />
@@ -23,7 +23,7 @@ export const Projects = (language: any) => {
             link: 'https://github.com/phbrg/c-finance',
             title: 'C-Finance',
             date: 'Jun. 2026',
-            description: lang == 'pt' ? 'Dashboard local-first de controle financeiro com projeções, análises e backup em JSON. Focado em privacidade, seus dados ficam com você.' : 'A local-first financial management dashboard with projections, analyses, and JSON backups, designed with privacy in mind—your data stays with you.',
+            description: lang == 'pt' ? 'Dashboard de finanças pessoais que roda local, para planejar receitas, despesas e investimentos, com projeções, análises e backup em JSON. Seus dados ficam com você.' : 'A personal finance dashboard that runs locally, to plan income, expenses and investments, with projections, analytics and JSON backups. Your data stays with you.',
             tags: ['React.js', 'TypeScript', 'Tailwind CSS', 'AI Agents']
           },
           {
@@ -31,8 +31,8 @@ export const Projects = (language: any) => {
             type: 'a',
             link: 'https://github.com/phbrg/zen-type',
             title: 'Zen Type',
-            date: lang == 'pt' ? 'Mai. 2026' : 'May. 2026',
-            description: lang == 'pt' ? 'Um clone minimalista do MonkeyType focado na língua portuguesa. Feito com AI.' : 'A minimalist clone of MonkeyType focused on the Portuguese language. Built with AI.',
+            date: lang == 'pt' ? 'Mai. 2026' : 'May 2026',
+            description: lang == 'pt' ? 'Clone minimalista do MonkeyType para quem digita em português. Feito com IA.' : 'A minimalist MonkeyType clone for typing in Portuguese. Built with AI.',
             tags: ['React.js', 'TypeScript', 'Tailwind CSS', 'AI']
           },
           {
@@ -41,8 +41,8 @@ export const Projects = (language: any) => {
             link: 'https://github.com/phbrg/sabaraapi',
             title: 'SabaraAPI',
             date: 'Jun. 2025',
-            description: lang == 'pt' ? 'API que simula um sistema ERP para um hospital real, criado como um projeto da faculdade.' : 'API that simulates an ERP system for a real hospital, created as a college project.',
-            tags: ['Restful API', 'Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy']
+            description: lang == 'pt' ? 'API que simula o sistema ERP de um hospital real, feita como projeto da faculdade.' : "An API that simulates a real hospital's ERP system, built as a college project.",
+            tags: ['REST API', 'Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy']
           },
           {
             id: 4,
@@ -50,8 +50,8 @@ export const Projects = (language: any) => {
             link: 'https://github.com/phbrg/shift-news',
             title: 'ShiftNews',
             date: 'Jun. 2024',
-            description: lang == 'pt' ? 'API Restful de um blog inspirado no Tabnews, desenvolvida no em Node.js (NestJS) com Prisma e PostgreSQL' : 'A restful blog API inspired in Tabnews, developed in Node.js (Nest), Prisma and PostgreSQL.',
-            tags: ['Restful API', 'NestJs', 'Prisma', 'PostgreSQL', 'TypeScript']
+            description: lang == 'pt' ? 'API REST de um blog inspirado no TabNews, feita com Node.js (NestJS), Prisma e PostgreSQL.' : 'A REST API for a blog inspired by TabNews, built with Node.js (NestJS), Prisma and PostgreSQL.',
+            tags: ['REST API', 'NestJS', 'Prisma', 'PostgreSQL', 'TypeScript']
           },
           {
             id: 5,
@@ -59,7 +59,7 @@ export const Projects = (language: any) => {
             link: 'https://github.com/phbrg/arkadius',
             title: 'Arkadius',
             date: lang == 'pt' ? 'Out. 2023' : 'Oct. 2023',
-            description: lang == 'pt' ? 'Rede social com criação, personalização e compartilhamento de perfil.' : 'Social Media Platform with Personal Profile, Profile Customization and Share Link on Profile.',
+            description: lang == 'pt' ? 'Rede social em que cada pessoa cria e personaliza o próprio perfil e compartilha o link dele.' : 'A social network where you create and customize your own profile and share its link.',
             tags: ['MVC', 'Node.js', 'Sequelize.js', 'PostgreSQL', 'JavaScript']
           },
           {
@@ -68,7 +68,7 @@ export const Projects = (language: any) => {
             link: 'https://github.com/phbrg/cashflow',
             title: 'Cashflow',
             date: 'Nov. 2023',
-            description: lang == 'pt' ? 'Aplicação de gestão financeira para gerir o seu dinheiro e receber conselhos de investimento.' : 'Financial Management App to Manage Your Money and Receive Investment Advice.',
+            description: lang == 'pt' ? 'Aplicação para controlar suas finanças e receber dicas de investimento.' : 'An app to track your finances and get investment tips.',
             tags: ['MVC', 'Node.js', 'Sequelize.js', 'PostgreSQL', 'JavaScript']
           },
         ]}

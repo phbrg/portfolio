@@ -5,16 +5,15 @@ import { Career } from '../../components/CareerCard/Career';
 
 export const About = (language: any) => {
   const lang = language.lang;
+  const pt = lang == 'pt';
   return (
     <main className={s.About}>
       <Intro
-        title={
-            lang == 'eng' ? 'About me' : 'Sobre mim'
-          }
+        title={pt ? 'Sobre mim' : 'About me'}
         description={
-          lang == 'eng' ? 
-          <>I’m a FullStack Developer passionate about technology and programming. I really like the Node.js ecosystem, especially technologies such as React.js and NestJS. Despite this, I venture into other technologies, mainly at college, where I develop projects mainly in Java and Python for backend and data analysis.<br/><br/>I am currently starting a new position as a SAP ABAP Analyst at Cognizant, a new experience where I look forward to learning a lot.</> : 
-          <>Sou um Desenvolvedor FullStack apaixonado por tecnologia e programação. Gosto muito do ecossistema Node.js, com foco especial em tecnologias como React.js e NestJS. Além disso, costumo me aventurar em outras ferramentas, principalmente na faculdade, onde desenvolvo projetos principalmente em Java e Python voltados para backend e análise de dados.<br/><br/>Atualmente, estou iniciando em um novo cargo de Analista SAP ABAP na Cognizant, uma nova experiência onde pretendo aprender muito.</>
+          pt ?
+          <>Sou desenvolvedor full stack e gosto de transformar problema em código. Trabalho mais com o ecossistema Node.js, principalmente React e NestJS, e na faculdade também escrevo bastante Java, Python e C#, em projetos de backend e análise de dados.<br/><br/>Faço Engenharia de Software na FIAP e estou na Cognizant desde novembro de 2024. Entrei como aprendiz em desenvolvimento e suporte técnico e hoje cuido da manutenção de sistemas corporativos em SAP ABAP.</> :
+          <>I'm a full stack developer who likes turning problems into code. I mostly work in the Node.js ecosystem, especially React and NestJS, and at college I also write a lot of Java, Python and C# for backend and data analysis projects.<br/><br/>I'm studying Software Engineering at FIAP and have been at Cognizant since November 2024. I joined as an apprentice in development and technical support, and today I maintain enterprise systems in SAP ABAP.</>
         }
         language={lang}
       />
@@ -22,19 +21,23 @@ export const About = (language: any) => {
         roles={[
           {
             id: 1,
-            title: lang == 'pt' ? 'Analista SAP ABAP Júnior' : 'SAP ABAP analyst',
+            title: pt ? 'Assistente SAP ABAP' : 'SAP ABAP Assistant',
             company: 'Cognizant',
-            date: lang == 'pt' ? 'Abr. 2026 - Presente' : 'Apr. 2026 - Current',
+            date: pt ? 'Abr. 2026 - Presente' : 'Apr. 2026 - Present',
+            bulletPoints: [
+              <>{pt ? 'Cuido da manutenção e da evolução de sistemas corporativos em SAP ABAP. Analiso as regras de negócio e uso o debugging para achar e corrigir falhas.' : 'I maintain and evolve enterprise systems in SAP ABAP. I analyze business rules and use debugging to find and fix faults.'}</>,
+              <>{pt ? 'Implemento correções e melhorias em funcionalidades que já existem e ajudo nas análises técnicas das demandas do negócio.' : 'I implement fixes and improvements to existing features and help with the technical analysis of business requests.'}</>,
+            ]
           },
           {
             id: 2,
-            title: lang == 'pt' ? 'Aprendiz em Desenvolvimento & Suporte Técnico' : 'Apprentice Developer & Technical Support',
+            title: pt ? 'Aprendiz em Desenvolvimento e Suporte Técnico' : 'Development and Technical Support Apprentice',
             company: 'Cognizant',
-            date:  lang == 'pt' ? 'Nov. 2024 - Fev. 2026' : 'Nov. 2024 - Feb. 2026',
+            date: pt ? 'Nov. 2024 - Fev. 2026' : 'Nov. 2024 - Feb. 2026',
             bulletPoints: [
-              <><span>{lang == 'pt' ? 'Desenvolvimento com Power Platform' : 'Power Platform Development'}: </span>{lang == 'pt' ? 'Desenvolvi soluções e novas funções usando Power Apps e Power Automate. O objetivo era simplificar processos e deixar a experiência do usuário mais rápida e eficiente.' : 'I developed custom solutions and new features using Power Apps and Power Automate. My goal was to simplify internal processes and improve the user experience.'}</>,
-              <><span>{lang == 'pt' ? 'Suporte LATAM em Espanhol' : 'LATAM Support (Spanish)'}: </span>{lang == 'pt' ? 'Fui responsável pelo suporte técnico especializado para a América Latina, atendendo em espanhol e gerenciando todos os chamados e incidentes através do ServiceNow.' : 'I was responsible for specialized technical support across Latin America, working in Spanish and managing all incidents and requests through ServiceNow.'}</>,
-              <><span>{lang == 'pt' ? 'Segurança e Automação' : 'Security and Automation'}: </span>{lang == 'pt' ? 'Ajudei a melhorar a segurança dos dados criando fluxos automáticos para gerenciar acessos e inativar usuários, garantindo que os processos seguissem as normas de compliance da empresa.' : 'I helped improve data security by creating automated workflows for access management and user deactivation, making sure everything followed company compliance standards.'}</>,
+              <>{pt ? 'Desenvolvi soluções internas com Power Apps e Power Automate para automatizar processos da empresa e deixar o dia a dia dos usuários mais rápido.' : 'I built internal solutions with Power Apps and Power Automate to automate company processes and speed up users\' day-to-day work.'}</>,
+              <>{pt ? 'Criei uma automação de gestão de acessos que envolve mais de 3.000 usuários e ajuda nos controles de compliance e de segurança da informação.' : 'I created an access management automation that covers more than 3,000 users and supports compliance and information security controls.'}</>,
+              <>{pt ? 'Dei suporte técnico a usuários da América Latina, em espanhol, e gerenciei os incidentes pelo ServiceNow.' : 'I gave technical support to users across Latin America, in Spanish, and handled incidents through ServiceNow.'}</>,
             ]
           }
         ]}

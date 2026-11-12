@@ -17,14 +17,14 @@ export const Contact = (language: any) => {
           lang == 'pt' ? 'Contato' : 'Contact'
         }
         description={
-          lang == 'pt' ? 'Entre em contacto comigo e acesse todos os meus links.' : 'Get in touch with me and access all my links.'
+          lang == 'pt' ? 'Fale comigo ou me encontre por aqui.' : 'Get in touch or find me on any of these.'
         }
         language={lang}
       />
       <div className={s.btnWrapper}>
         <Button 
-          title='Linkedin'
-          description={lang == 'pt' ? 'Se conecte comigo no meu LinkedIn.' : 'Connect with me on my LinkedIn.'}
+          title='LinkedIn'
+          description={lang == 'pt' ? 'Vamos nos conectar no LinkedIn.' : "Let's connect on LinkedIn."}
           style='link'
           linkIcon='link'
           icon={<FiLinkedin />}
@@ -32,8 +32,8 @@ export const Contact = (language: any) => {
           redirect={true}
         />
         <Button 
-          title='Github'
-          description={lang == 'pt' ? 'Me siga no Github.' : 'Follow me on Github.'}
+          title='GitHub'
+          description={lang == 'pt' ? 'Meu código está no GitHub.' : 'My code lives on GitHub.'}
           style='link'
           linkIcon='link'
           icon={<FiGithub />}
@@ -42,7 +42,7 @@ export const Contact = (language: any) => {
         />
         <Button 
           title={lang == 'pt' ? 'Currículo' : 'Resume'}
-          description={lang == 'pt' ? 'Acesse o meu currículo.' : 'Access my resume.'}
+          description={lang == 'pt' ? 'Meu currículo completo.' : 'My full resume.'}
           style='link'
           linkIcon='link'
           icon={<FiFile />}
@@ -53,7 +53,7 @@ export const Contact = (language: any) => {
         />
         <Button 
           title='Email'
-          description={lang == 'pt' ? 'Me envie um email.' : 'Send an Email to me.'}
+          description={lang == 'pt' ? 'Me escreva por email.' : 'Send me an email.'}
           style='link'
           linkIcon='link'
           icon={<FiMail />}

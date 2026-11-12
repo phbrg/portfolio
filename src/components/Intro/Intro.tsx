@@ -16,7 +16,7 @@ export const Intro = ({title, description, language}: IntroType) => {
       <NavLink to={`/${language}`} className={s.link}>
         <FiArrowLeft className={s.ReturnIcon} />
         <p>{
-          language == 'eng' ? 'Return home' : 'Retornar ao inicio'
+          language == 'eng' ? 'Return home' : 'Voltar ao início'
         }</p>
       </NavLink>
       <div className={s.textsWrapper}>
