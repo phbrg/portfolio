@@ -1,6 +1,6 @@
 import s from './Home.module.css'
 
-import { FiUser, FiPhoneCall, FiBox } from "react-icons/fi";
+import { FiUser, FiPhoneCall, FiBox, FiAward } from "react-icons/fi";
 
 import { Button } from '../../components/Button/Button'
 
@@ -43,6 +43,19 @@ export const Home = (language: any) => {
             linkIcon='arrow'
             link='projects' 
             redirect={false} 
+          />
+          <Button
+            style='small'
+            title={
+              lang == 'eng' ? 'Achievements' : 'Conquistas'
+            }
+            description={
+              lang == 'eng' ? 'Awards, recognitions and certificates.' : 'Premiações, reconhecimentos e certificados.'
+            }
+            icon={<FiAward />}
+            linkIcon='arrow'
+            link='achievements'
+            redirect={false}
           />
           <Button 
             style='small' 
