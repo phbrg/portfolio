@@ -46,6 +46,18 @@ export const Achievements = (language: any) => {
               label: pt ? 'Ver certificado' : 'View certificate',
             },
           },
+          {
+            id: 3,
+            title: pt ? '1º lugar na Global Solution Citizen Tech FIAP 2026' : '1st place at Global Solution Citizen Tech FIAP 2026',
+            company: 'FIAP',
+            description: pt
+              ? 'A Global Solution do 2º semestre de 2026 foi mais uma avaliação final em que todos os alunos competem entre si. Meu grupo ficou em 1º lugar.'
+              : 'The 2nd-semester 2026 Global Solution was another final assessment where all students compete against each other. My team placed 1st.',
+            link: {
+              href: encodeURI('/GS 11_2026 2SEMESTRE - CITIZEN TECH.pdf'),
+              label: pt ? 'Ver certificado' : 'View certificate',
+            },
+          },
         ]}
         language={lang}
       />
